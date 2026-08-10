@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medication Safety Hub | Hospital Sibu Pharmacy Department</title>
+
+<!--
+============================================================================
+ HOW TO EDIT THIS WEBSITE (no coding experience needed)
+============================================================================
+ This is ONE file. You can open it in Notepad, TextEdit, or (better) a
+ free editor called "VS Code" to make changes, then save and re-open the
+ file in a browser to see the update.
+
+ 1. Use Ctrl+F (or Cmd+F) to find the text you want to change on the
+    page, then edit ONLY the words between the ">" and "<" symbols.
+    Example:  <h1>Medication Safety Week 2026</h1>
+              Only change "Medication Safety Week 2026".
+
+ 2. Every editable block below is marked with a comment like this:
+      <!-- EDIT: Committee contact details -->
+    Search for "EDIT:" to jump straight to the parts you're most likely
+    to update (dates, schedule, contact info, links).
+
+ 3. Do NOT delete < > tags, quotation marks ("), or the class="..." bits.
+    If something breaks, undo your last change.
+
+ 4. To publish it, ask your IT/Intranet team to upload this .html file
+    to the hospital intranet, or open it directly in any web browser.
+============================================================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    /* ---- EDIT: Color palette ------------------------------------- */
+    --navy:      #0A2E4D;   /* deepest blue - nav, footer, hero */
+    --blue:      #14568C;   /* primary brand blue */
+    --blue-mid:  #1E75B8;
+    --sky:       #4FA3D1;   /* accent blue */
+    --ice:       #EFF5FA;   /* page background */
+    --white:     #FFFFFF;
+    --ink:       #142433;   /* body text */
+    --ink-soft:  #4C6377;   /* secondary text */
+    --line:      #D8E4EE;   /* hairline borders */
+    --alert:     #B23A2E;   /* high-alert red, used sparingly */
+    --amber:     #C67F16;   /* caution amber, used sparingly */
+    --good:      #1E7A54;   /* confirmation green, used sparingly */
+
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    --radius: 14px;
+    --shadow: 0 10px 30px -12px rgba(10,46,77,0.25);
+  }
+
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    font-family: var(--font-body);
+    color: var(--ink);
+    background: var(--ice);
+    line-height: 1.6;
+  }
+  img,svg{ max-width:100%; display:block; }
+  a{ color: inherit; }
+  h1,h2,h3,h4{ font-family: var(--font-display); margin:0 0 .5em; line-height:1.15; }
+  p{ margin:0 0 1em; }
+  .container{ max-width: 1140px; margin:0 auto; padding: 0 24px; }
+  .eyebrow{
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .section{ padding: 88px 0; }
+  .section-head{ max-width: 640px; margin-bottom: 48px; }
+  .section-head .eyebrow{ color: var(--blue-mid); margin-bottom: 10px; display:block; }
+  .section-head h2{ font-size: clamp(28px, 3.4vw, 38px); color: var(--navy); }
+  .section-head p{ color: var(--ink-soft); font-size: 17px; }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family: var(--font-body); font-weight:600; font-size:15px;
+    padding: 13px 24px; border-radius: 999px; text-decoration:none;
+    border: 1.5px solid transparent; cursor:pointer; transition: all .18s ease;
+  }
+  .btn-primary{ background: var(--white); color: var(--navy); }
+  .btn-primary:hover{ background: var(--sky); color: var(--white); transform: translateY(-1px); }
+  .btn-outline{ border-color: rgba(255,255,255,.55); color: var(--white); }
+  .btn-outline:hover{ background: rgba(255,255,255,.12); }
+  .btn-dark{ background: var(--navy); color: var(--white); }
+  .btn-dark:hover{ background: var(--blue); }
+
+  /* ---------------- NAV ---------------- */
+  header.site-nav{
+    position: sticky; top:0; z-index: 100;
+    background: rgba(10,46,77,0.96);
+    backdrop-filter: blur(6px);
+    color: var(--white);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .nav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 14px 24px; max-width:1140px; margin:0 auto;
+  }
+  .brand{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--white); }
+  .brand-mark{
+    width:34px; height:34px; border-radius:9px;
+    background: linear-gradient(135deg, var(--sky), var(--blue-mid));
+    display:flex; align-items:center; justify-content:center;
+    font-family: var(--font-mono); font-weight:700; font-size:13px; flex-shrink:0;
+  }
+  .brand-text{ font-family: var(--font-display); font-weight:600; font-size:16.5px; letter-spacing:-.01em; }
+  .brand-text small{ display:block; font-family: var(--font-mono); font-weight:500; font-size:10.5px; letter-spacing:.08em; opacity:.65; text-transform:uppercase; }
+
+  nav.links{ display:flex; align-items:center; gap:28px; }
+  nav.links a{ text-decoration:none; font-size:14.5px; font-weight:500; color: rgba(255,255,255,.85); }
+  nav.links a:hover{ color: var(--white); }
+  .nav-cta{ font-size:13.5px !important; padding:9px 18px !important; }
+
+  .hamburger{ display:none; background:none; border:none; cursor:pointer; padding:6px; }
+  .hamburger span{ display:block; width:22px; height:2px; background:var(--white); margin:5px 0; border-radius:2px; }
+
+  /* ---------------- QUICK-JUMP BAR ---------------- */
+  .quickjump-wrap{
+    position: sticky; top: 66px; z-index: 90;
+    background: var(--white); border-bottom: 1px solid var(--line);
+    box-shadow: 0 2px 10px -6px rgba(10,46,77,.15);
+  }
+  .quickjump{
+    display:flex; gap:8px; overflow-x:auto; padding: 10px 24px;
+    max-width:1140px; margin:0 auto; scrollbar-width:none;
+  }
+  .quickjump::-webkit-scrollbar{ display:none; }
+  .qj-item{
+    display:flex; align-items:center; gap:7px; flex-shrink:0;
+    font-family: var(--font-body); font-weight:600; font-size:13px;
+    color: var(--blue); background: var(--ice); border:1px solid var(--line);
+    padding: 8px 15px; border-radius: 999px; text-decoration:none; white-space:nowrap;
+    transition: all .15s ease;
+  }
+  .qj-item svg{ width:15px; height:15px; flex-shrink:0; }
+  .qj-item:hover{ background: var(--navy); color: var(--white); border-color: var(--navy); }
+
+  /* ---------------- HERO COUNTDOWN CARD ---------------- */
+  .hero-countdown-card{
+    background: var(--white); border-radius: 16px; overflow:hidden; box-shadow: var(--shadow); color: var(--ink);
+  }
+  .hero-countdown-card .stripe{ height:8px; background: linear-gradient(90deg, var(--sky), var(--blue-mid)); }
+  .hero-countdown-card .body{ padding: 26px 26px 24px; }
+  .hero-countdown-card .rx{ font-family: var(--font-mono); font-size:11px; letter-spacing:.1em; color: var(--blue-mid); font-weight:600; display:flex; justify-content:space-between; margin-bottom:16px; }
+  .hero-countdown-card .lbl-top{ font-size:14px; color:var(--ink-soft); margin-bottom:14px; }
+  .hero-countdown{ display:grid; grid-template-columns: repeat(4,1fr); gap:8px; margin-bottom:18px; }
+  .hero-countdown .cell{ background: var(--ice); border:1px solid var(--line); border-radius:12px; padding:14px 4px; text-align:center; }
+  .hero-countdown .cell .val{ font-family: var(--font-display); font-size:28px; font-weight:700; color:var(--navy); line-height:1; }
+  .hero-countdown .cell .lbl{ font-family: var(--font-mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); margin-top:5px; }
+  .hero-countdown-card .footline{ display:flex; justify-content:space-between; align-items:center; padding-top:14px; border-top:1px dashed var(--line); font-size:13px; color:var(--ink-soft); }
+  .hero-countdown-card .footline strong{ color:var(--navy); font-weight:600; }
+  @media (max-width:560px){ .hero-countdown .cell .val{ font-size:22px; } }
+
+  /* ---------------- HERO ---------------- */
+  .hero{
+    background: radial-gradient(120% 140% at 15% 0%, #123f66 0%, var(--navy) 55%, #082238 100%);
+    color: var(--white);
+    padding: 90px 0 70px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:0;
+    background-image: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 22px 22px;
+    opacity:.5; pointer-events:none;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns: 1.15fr 0.85fr; gap:56px; align-items:center;
+    position:relative; z-index:1;
+  }
+  .hero h1{ font-size: clamp(34px, 4.6vw, 54px); margin-bottom:18px; }
+  .hero .lead{ font-size:18px; color: rgba(255,255,255,.82); max-width:520px; margin-bottom:28px; }
+  .hero-actions{ display:flex; gap:12px; flex-wrap:wrap; margin-bottom:34px; }
+  .hero-meta{ display:flex; gap:26px; flex-wrap:wrap; }
+  .hero-meta div{ font-family: var(--font-mono); font-size:12px; letter-spacing:.06em; color: rgba(255,255,255,.6); text-transform:uppercase; }
+  .hero-meta strong{ display:block; font-family: var(--font-body); font-size:15px; color:var(--white); font-weight:600; text-transform:none; letter-spacing:0; margin-top:3px; }
+
+  /* Signature element: the "medication label" card */
+  .med-label{
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    overflow:hidden;
+    color: var(--ink);
+  }
+  .med-label .stripe{ height:8px; background: linear-gradient(90deg, var(--sky), var(--blue-mid)); }
+  .med-label .body{ padding: 22px 24px 24px; }
+  .med-label .rx{ font-family: var(--font-mono); font-size:11px; letter-spacing:.1em; color: var(--blue-mid); font-weight:600; display:flex; justify-content:space-between; margin-bottom:14px; }
+  .med-label .title{ font-family:var(--font-display); font-size:20px; font-weight:600; color:var(--navy); margin-bottom:4px; }
+  .med-label .sub{ font-size:13.5px; color:var(--ink-soft); margin-bottom:16px; }
+  .med-label .barcode{
+    height:26px; margin-top:16px;
+    background: repeating-linear-gradient(90deg, var(--navy) 0 2px, transparent 2px 5px, var(--navy) 5px 6px, transparent 6px 11px, var(--navy) 11px 14px, transparent 14px 17px);
+    opacity:.75; border-radius:2px;
+  }
+  .date-badge{
+    display:flex; align-items:center; gap:14px; padding-top:14px; margin-top:14px; border-top:1px dashed var(--line);
+  }
+  .date-badge .num{ font-family:var(--font-display); font-size:30px; font-weight:700; color:var(--navy); line-height:1; }
+  .date-badge .txt{ font-size:12.5px; color:var(--ink-soft); line-height:1.4; }
+
+  /* ---------------- TICKER ---------------- */
+  .ticker-wrap{ background: var(--white); border-bottom:1px solid var(--line); overflow:hidden; }
+  .ticker{ display:flex; white-space:nowrap; padding:13px 0; animation: scroll 32s linear infinite; }
+  .ticker span{ font-family: var(--font-mono); font-size:13px; color: var(--blue); padding:0 34px; border-right:1px solid var(--line); font-weight:500; }
+  @keyframes scroll{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+  @media (prefers-reduced-motion: reduce){ .ticker{ animation:none; overflow-x:auto; } }
+
+  /* ---------------- ADR CAMPAIGN ---------------- */
+  .adr-section{
+    background: var(--navy);
+    color: var(--white);
+    padding: 70px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .adr-section::before{
+    content:"";
+    position:absolute; top:-40%; right:-10%; width:520px; height:520px;
+    background: radial-gradient(circle, rgba(79,163,209,.18) 0%, transparent 70%);
+    pointer-events:none;
+  }
+  .adr-badge{
+    display:inline-flex; align-items:center; gap:8px;
+    background: rgba(198,127,22,.18); border:1px solid rgba(198,127,22,.4);
+    color: #E8B45B; font-family: var(--font-mono); font-size:11.5px; letter-spacing:.08em;
+    text-transform:uppercase; padding:7px 14px; border-radius:999px; margin-bottom:18px;
+  }
+  .adr-badge .pulse{ width:7px; height:7px; border-radius:50%; background:#E8B45B; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
+  @media (prefers-reduced-motion: reduce){ .adr-badge .pulse{ animation:none; } }
+
+  .adr-grid{ display:grid; grid-template-columns: 1.15fr .85fr; gap:48px; align-items:start; margin-top:36px; }
+  .adr-tagline{ font-family: var(--font-display); font-style:normal; font-size:19px; color:#BFE0F5; margin-bottom:24px; padding-left:16px; border-left:3px solid var(--sky); }
+
+  .adr-checklist{ list-style:none; margin:0 0 28px; padding:0; display:grid; gap:10px; }
+  .adr-checklist li{
+    display:flex; align-items:flex-start; gap:10px; font-size:14.5px; color: rgba(255,255,255,.85);
+    background: rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:10px; padding:12px 14px;
+  }
+  .adr-checklist svg{ flex-shrink:0; margin-top:2px; color: var(--sky); }
+
+  .adr-guide-link{
+    display:inline-flex; align-items:center; gap:10px;
+    background: rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2);
+    border-radius:12px; padding:14px 20px; text-decoration:none; color:var(--white);
+    font-size:14.5px; font-weight:600; transition: background .15s ease;
+  }
+  .adr-guide-link:hover{ background: rgba(255,255,255,.16); }
+
+  /* Award card + countdown */
+  .award-card{
+    background: var(--white); color: var(--ink); border-radius: 16px; overflow:hidden; box-shadow: var(--shadow);
+  }
+  .award-card .stripe{ height:7px; background: linear-gradient(90deg, var(--amber), var(--sky)); }
+  .award-card .body{ padding: 26px 26px 28px; }
+  .award-card .rx{ font-family: var(--font-mono); font-size:11px; letter-spacing:.1em; color: var(--amber); font-weight:600; margin-bottom:10px; }
+  .award-card h3{ font-size:21px; color:var(--navy); margin-bottom:6px; }
+  .award-card .period{ font-size:13.5px; color:var(--ink-soft); margin-bottom:18px; }
+
+  .countdown{ display:grid; grid-template-columns: repeat(4,1fr); gap:8px; margin-bottom:20px; }
+  .countdown .cell{ background: var(--ice); border:1px solid var(--line); border-radius:10px; padding:10px 4px; text-align:center; }
+  .countdown .cell .val{ font-family: var(--font-display); font-size:22px; font-weight:700; color:var(--navy); line-height:1; }
+  .countdown .cell .lbl{ font-family: var(--font-mono); font-size:9.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); margin-top:4px; }
+
+  .award-card .elig{ font-size:13.5px; color:var(--ink-soft); border-top:1px dashed var(--line); padding-top:16px; }
+  .award-card .elig strong{ color:var(--navy); }
+
+  @media (max-width: 900px){ .adr-grid{ grid-template-columns:1fr; } }
+  @media (max-width: 560px){ .countdown{ grid-template-columns: repeat(4,1fr); } .countdown .cell .val{ font-size:18px; } }
+
+  /* ---------------- ABOUT ---------------- */
+  .about-grid{ display:grid; grid-template-columns: 1fr 1fr; gap:56px; align-items:start; }
+  .about-copy p{ color: var(--ink-soft); font-size:16px; }
+  .about-copy h3{ color:var(--navy); font-size:19px; margin-top:22px; }
+  .stat-card{
+    background: var(--white); border:1px solid var(--line); border-radius: var(--radius);
+    padding:22px; display:flex; gap:16px; align-items:flex-start; margin-bottom:14px;
+  }
+  .stat-card .ic{ width:38px; height:38px; border-radius:9px; background: var(--ice); display:flex; align-items:center; justify-content:center; flex-shrink:0; color: var(--blue); }
+  .stat-card h4{ font-family:var(--font-body); font-size:15.5px; font-weight:600; color:var(--navy); margin:0 0 4px; }
+  .stat-card p{ font-size:14px; color: var(--ink-soft); margin:0; }
+
+  /* ---------------- RIGHTS / THEMES ---------------- */
+  .rights-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; }
+  .right-card{
+    background: var(--white); border:1px solid var(--line); border-radius: var(--radius);
+    padding: 24px; position:relative; overflow:hidden;
+  }
+  .right-card .n{
+    font-family: var(--font-mono); font-size:12px; color: var(--sky); font-weight:600; letter-spacing:.08em;
+  }
+  .right-card h3{ font-size:18px; color:var(--navy); margin:8px 0 6px; }
+  .right-card p{ font-size:14px; color:var(--ink-soft); margin:0; }
+
+  .alert-box{
+    margin-top: 40px; background: #FBEEEC; border:1px solid #EAC7C1; border-left:4px solid var(--alert);
+    border-radius: var(--radius); padding: 22px 26px;
+  }
+  .alert-box .eyebrow{ color: var(--alert); }
+  .alert-box h4{ font-family:var(--font-body); color: var(--navy); font-size:16.5px; margin:8px 0 8px; }
+  .alert-box ul{ margin:0; padding-left:18px; color: var(--ink-soft); font-size:14.5px; }
+  .alert-box li{ margin-bottom:4px; }
+
+  /* ---------------- SCHEDULE ---------------- */
+  .schedule-track{ display:grid; grid-template-columns: repeat(5, 1fr); gap:16px; }
+  .day-card{
+    background: var(--white); border-radius: var(--radius); border:1px solid var(--line);
+    overflow:hidden; display:flex; flex-direction:column;
+  }
+  .day-card .stripe{ height:6px; }
+  .day-card .body{ padding:18px 18px 20px; flex:1; display:flex; flex-direction:column; }
+  .day-card .day{ font-family:var(--font-mono); font-size:11.5px; letter-spacing:.08em; color:var(--ink-soft); text-transform:uppercase; }
+  .day-card .date{ font-family:var(--font-display); font-size:22px; color:var(--navy); font-weight:700; margin:2px 0 10px; }
+  .day-card .theme{ font-size:14.5px; font-weight:600; color:var(--navy); margin-bottom:8px; }
+  .day-card .desc{ font-size:13px; color:var(--ink-soft); margin-bottom:0; flex:1; }
+  .day-card .audience{ font-family:var(--font-mono); font-size:10.5px; color:var(--blue-mid); text-transform:uppercase; letter-spacing:.05em; margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); }
+
+  /* ---------------- ACTIVITIES / SCHEDULE ---------------- */
+  .status-pill{
+    display:inline-flex; align-items:center; gap:6px; font-family: var(--font-mono); font-size:10.5px;
+    letter-spacing:.06em; text-transform:uppercase; padding:5px 12px; border-radius:999px; font-weight:600; flex-shrink:0;
+  }
+  .status-pill .dot{ width:6px; height:6px; border-radius:50%; background:currentColor; }
+  .status-pill.ongoing{ background:#E4F3EC; color:var(--good); border:1px solid #BFE3D2; }
+  .status-pill.pending{ background:#FCF2E1; color:var(--amber); border:1px solid #F0D9AE; }
+
+  .activity-list{ display:grid; gap:16px; }
+  .activity-card{ background: var(--white); border:1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; }
+  .activity-card .top-row{ display:flex; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:6px; flex-wrap:wrap; }
+  .activity-card h3{ font-size:19px; color:var(--navy); margin:0; }
+  .activity-card .meta{ font-family: var(--font-mono); font-size:11.5px; color:var(--ink-soft); margin-bottom:14px; }
+  .activity-card .dates{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:14px; }
+  .activity-card .date-chip{ background: var(--ice); border:1px solid var(--line); border-radius:8px; padding:8px 13px; font-size:12.5px; color:var(--ink); }
+  .activity-card .date-chip strong{ color:var(--navy); display:block; font-family: var(--font-mono); font-size:9.5px; text-transform:uppercase; letter-spacing:.05em; margin-bottom:3px; font-weight:600; }
+  .activity-card p.desc{ color:var(--ink-soft); font-size:14.5px; margin:0; }
+  .activity-card a.desc-link{ color:var(--blue-mid); font-weight:600; text-decoration:none; }
+  .activity-card a.desc-link:hover{ text-decoration:underline; }
+
+  /* ---------------- RESOURCES / TABS ---------------- */
+  .tabs{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px; }
+  .tab-btn{
+    font-family: var(--font-body); font-weight:600; font-size:13.5px;
+    padding:10px 18px; border-radius:999px; border:1.5px solid var(--line);
+    background: var(--white); color: var(--ink-soft); cursor:pointer; transition: all .15s ease;
+  }
+  .tab-btn.active{ background: var(--navy); border-color: var(--navy); color: var(--white); }
+  .tab-btn:hover:not(.active){ border-color: var(--sky); color: var(--blue); }
+
+  .tab-panel{ display:none; }
+  .tab-panel.active{ display:block; animation: fade .25s ease; }
+  @keyframes fade{ from{ opacity:0; transform:translateY(4px);} to{ opacity:1; transform:translateY(0);} }
+
+  .resource-grid{ display:grid; grid-template-columns: repeat(2, 1fr); gap:16px; }
+  .resource-card{
+    background: var(--white); border:1px solid var(--line); border-radius: var(--radius);
+    padding:20px 22px; display:flex; gap:14px;
+  }
+  .resource-card .dot{ width:8px; height:8px; border-radius:50%; background: var(--sky); margin-top:7px; flex-shrink:0; }
+  .resource-card p{ margin:0; font-size:14.5px; color: var(--ink); }
+
+  /* ---------------- GET INVOLVED ---------------- */
+  .involve{ background: linear-gradient(135deg, var(--blue), var(--navy)); color:var(--white); border-radius: 20px; padding: 52px; }
+  .involve-grid{ display:grid; grid-template-columns: 1.1fr 0.9fr; gap:40px; align-items:center; }
+  .involve h2{ font-size: clamp(24px,3vw,32px); }
+  .involve p{ color: rgba(255,255,255,.82); }
+  .toolkit-list{ display:flex; flex-direction:column; gap:10px; }
+  .toolkit-item{
+    display:flex; align-items:center; justify-content:space-between;
+    background: rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18);
+    border-radius:12px; padding:14px 18px; text-decoration:none; color:var(--white);
+    font-size:14.5px; font-weight:500; transition: background .15s ease;
+  }
+  .toolkit-item:hover{ background: rgba(255,255,255,.16); }
+  .toolkit-item span.tag{ font-family: var(--font-mono); font-size:10.5px; opacity:.7; }
+
+  /* ---------------- CONTACT ---------------- */
+  .contact-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; }
+  .contact-card{ background: var(--white); border:1px solid var(--line); border-radius: var(--radius); padding:24px; }
+  .contact-card .eyebrow{ color: var(--blue-mid); margin-bottom:10px; display:block; }
+  .contact-card h4{ font-family:var(--font-body); font-size:16px; color:var(--navy); margin:0 0 10px; }
+  .contact-card p{ font-size:14px; color:var(--ink-soft); margin:0 0 4px; }
+
+  /* ---------------- FOOTER ---------------- */
+  footer{ background: var(--navy); color: rgba(255,255,255,.7); padding: 40px 0 26px; }
+  .footer-grid{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; padding-bottom:24px; border-bottom:1px solid rgba(255,255,255,.1); margin-bottom:20px; }
+  .footer-brand{ display:flex; align-items:center; gap:10px; color:var(--white); font-family:var(--font-display); font-weight:600; }
+  footer .fine{ font-size:12.5px; }
+  footer nav{ display:flex; gap:20px; }
+  footer nav a{ text-decoration:none; color: rgba(255,255,255,.7); font-size:13.5px; }
+  footer nav a:hover{ color:var(--white); }
+
+  /* ---------------- RESPONSIVE ---------------- */
+  @media (max-width: 900px){
+    .nav-cta{ display:none; }
+    .hero-grid{ grid-template-columns: 1fr; }
+    .about-grid{ grid-template-columns: 1fr; }
+    .rights-grid{ grid-template-columns: repeat(2,1fr); }
+    .schedule-track{ grid-template-columns: repeat(2,1fr); }
+    .resource-grid{ grid-template-columns: 1fr; }
+    .involve-grid{ grid-template-columns: 1fr; }
+    .involve{ padding: 34px 24px; }
+    .contact-grid{ grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px){
+    .section{ padding:60px 0; }
+    .rights-grid{ grid-template-columns: 1fr; }
+    .schedule-track{ grid-template-columns: 1fr; }
+    .hero{ padding:70px 0 50px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- =======================================================
+     NAVIGATION
+======================================================= -->
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">MS</span>
+      <span class="brand-text">Medication Safety Hub
+        <small><!-- EDIT: Hospital name --> Hospital Sibu · Pharmacy Dept</small>
+      </span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#adr-campaign" class="btn btn-primary nav-cta">View ADR Campaign</a>
+    </nav>
+  </div>
+</header>
+
+<!-- =======================================================
+     QUICK-JUMP BAR — simple icon shortcuts to each section
+======================================================= -->
+<div class="quickjump-wrap">
+  <div class="quickjump">
+    <a href="#adr-campaign" class="qj-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
+      ADR Campaign
+    </a>
+    <a href="#themes" class="qj-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      Key Themes
+    </a>
+    <a href="#schedule" class="qj-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      Schedule
+    </a>
+    <a href="#resources" class="qj-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      Resources
+    </a>
+    <a href="#involved" class="qj-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      Get Involved
+    </a>
+  </div>
+</div>
+
+<!-- =======================================================
+     HERO — EDIT: Campaign title, dates, purpose statement
+======================================================= -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="adr-badge" style="margin-bottom:16px;"><span class="pulse"></span> 2026 Global Theme: "Side effects: Don't ignore them, report them."</span>
+      <span class="eyebrow" style="color:var(--sky); display:block;">Hospital Sibu · Pharmacy Department · Medication Safety Committee</span>
+      <h1>Medication Safety Week 2026</h1>
+      <p class="lead">
+        <!-- EDIT: Purpose statement --> 
+        A week dedicated to strengthening medication safety knowledge and practice across
+        every role in patient care — because every dose, every patient, every time, matters.
+      </p>
+      <div class="hero-actions">
+        <a href="#schedule" class="btn btn-primary">View the Week's Schedule</a>
+        <a href="#resources" class="btn btn-outline">Resources by Role</a>
+      </div>
+      <div class="hero-meta">
+        <div>Campaign Dates
+          <strong>2 – 6 November 2026</strong>
+        </div>
+        <div>Organised by
+          <strong>Medication Safety Committee</strong>
+        </div>
+        <div>Open to
+          <strong>All Clinical Staff</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Signature element: medication-label styled countdown card -->
+    <div class="hero-countdown-card">
+      <div class="stripe"></div>
+      <div class="body">
+        <div class="rx"><span>RX · COUNTDOWN</span><span>SIBU / MSC</span></div>
+        <p class="lbl-top">Medication Safety Week 2026 begins in</p>
+        <div class="hero-countdown" id="heroCountdown">
+          <div class="cell"><div class="val" id="hcDays">--</div><div class="lbl">Days</div></div>
+          <div class="cell"><div class="val" id="hcHours">--</div><div class="lbl">Hours</div></div>
+          <div class="cell"><div class="val" id="hcMins">--</div><div class="lbl">Mins</div></div>
+          <div class="cell"><div class="val" id="hcSecs">--</div><div class="lbl">Secs</div></div>
+        </div>
+        <div class="footline">
+          <span>2–6 Nov 2026</span>
+          <strong>Medication Without Harm</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================================
+     TICKER — EDIT: rotating reminder messages
+======================================================= -->
+<div class="ticker-wrap">
+  <div class="ticker" id="tickerRow">
+    <span>THINK · CHECK · CONFIRM — every medication, every time</span>
+    <span>REPORT NEAR MISSES — a just culture keeps patients safe</span>
+    <span>DOUBLE-CHECK HIGH-ALERT MEDICATIONS</span>
+    <span>VERIFY 2 PATIENT IDENTIFIERS BEFORE ADMINISTRATION</span>
+    <span>THINK · CHECK · CONFIRM — every medication, every time</span>
+    <span>REPORT NEAR MISSES — a just culture keeps patients safe</span>
+    <span>DOUBLE-CHECK HIGH-ALERT MEDICATIONS</span>
+    <span>VERIFY 2 PATIENT IDENTIFIERS BEFORE ADMINISTRATION</span>
+  </div>
+</div>
+
+<!-- =======================================================
+     ADR REPORTING CAMPAIGN — EDIT: campaign copy, eligibility, guide link
+======================================================= -->
+<section class="adr-section" id="adr-campaign">
+  <div class="container">
+    <div class="adr-badge"><span class="pulse"></span> Campaign live now · 1 Jul – 31 Oct 2026</div>
+    <span class="eyebrow" style="color:var(--sky); display:block; margin-bottom:10px;">Global Medication Safety Week 2026 Theme</span>
+    <h2 style="font-size:clamp(26px,3.2vw,36px); max-width:680px;">"Side effects: Don't ignore them, report them."</h2>
+
+    <div class="adr-grid">
+      <div>
+        <p class="adr-tagline">
+          The Pharmacy Department is launching an ADR Reporting Campaign to promote patient
+          safety through active reporting of adverse drug reactions — every report contributes
+          to safer patient care.
+        </p>
+
+        <h3 style="font-size:18px; color:var(--white); margin-bottom:14px;">What counts as a quality ADR report?</h3>
+        <ul class="adr-checklist">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Patient identifiers</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Suspected medication(s)</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Description of the adverse reaction and onset</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Clinical outcome and/or management</li>
+        </ul>
+
+        <h3 style="font-size:18px; color:var(--white); margin-bottom:14px; margin-top:24px;">How to report</h3>
+        <ul class="adr-checklist">
+          <li><span style="font-family:var(--font-mono); color:var(--sky); font-weight:700; flex-shrink:0;">1</span> Fill in the manual form <em>"Report on Suspected Adverse Drug Reactions"</em> — also known as the Blue Form / Borang ADR.</li>
+          <li><span style="font-family:var(--font-mono); color:var(--sky); font-weight:700; flex-shrink:0;">2</span> The manual form is mandatory. PRIC/DIS (Pharmacy Department) will enter the data into PhIS.</li>
+          <li><span style="font-family:var(--font-mono); color:var(--sky); font-weight:700; flex-shrink:0;">3</span> PRIC verifies and confirms the report in PhIS before it is submitted to NPRA.</li>
+        </ul>
+
+        <!-- EDIT: this points to ADR_Reporting_Guide.pdf, which must sit in the SAME folder as this html file -->
+        <a href="ADR_Reporting_Guide.pdf" target="_blank" class="adr-guide-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>
+          Download the ADR Reporting Quick Guide (PDF)
+        </a>
+      </div>
+
+      <div class="award-card">
+        <div class="stripe"></div>
+        <div class="body">
+          <div class="rx">AWARD · CAMPAIGN 2026</div>
+          <h3>Medication Safety Hero Award</h3>
+          <p class="period">Winner announced 5 November 2026</p>
+
+          <div class="countdown" id="adrCountdown">
+            <div class="cell"><div class="val" id="cdDays">--</div><div class="lbl">Days</div></div>
+            <div class="cell"><div class="val" id="cdHours">--</div><div class="lbl">Hours</div></div>
+            <div class="cell"><div class="val" id="cdMins">--</div><div class="lbl">Mins</div></div>
+            <div class="cell"><div class="val" id="cdSecs">--</div><div class="lbl">Secs</div></div>
+          </div>
+          <p style="font-size:12px; font-family:var(--font-mono); color:var(--ink-soft); margin-top:-10px; margin-bottom:18px;">until the 31 Oct 2026 submission deadline</p>
+
+          <p class="elig"><strong>Eligibility:</strong> All doctors, nurses, and healthcare professionals.<br><br>
+          The healthcare professional who submits the highest number of <strong>quality</strong> ADR reports during the campaign period will receive the award.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================================
+     KEY THEMES / "RIGHTS" — EDIT: add/remove cards as needed
+======================================================= -->
+<section class="section" id="themes" style="background:var(--white); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why This Week Matters</span>
+      <h2>The Rights, every time</h2>
+      <p>
+        Medication errors are one of the most common — and most preventable — causes of harm
+        in healthcare. This shared checklist applies across every stage of the medication
+        process: prescribing, dispensing, and administering.
+      </p>
+    </div>
+    <div class="rights-grid">
+      <div class="right-card"><span class="n">01</span><h3>Right Patient</h3><p>Confirm identity using at least two identifiers before any medication step.</p></div>
+      <div class="right-card"><span class="n">02</span><h3>Right Drug</h3><p>Check the name carefully — especially for look-alike, sound-alike (LASA) medications.</p></div>
+      <div class="right-card"><span class="n">03</span><h3>Right Dose</h3><p>Verify calculations independently, particularly for high-alert and weight-based dosing.</p></div>
+      <div class="right-card"><span class="n">04</span><h3>Right Route</h3><p>Confirm the intended route matches the order — never assume.</p></div>
+      <div class="right-card"><span class="n">05</span><h3>Right Time</h3><p>Administer within the appropriate window and note any deviation with reason.</p></div>
+      <div class="right-card"><span class="n">06</span><h3>Right Documentation</h3><p>Record clearly and promptly — undocumented care is difficult to verify or hand over safely.</p></div>
+    </div>
+
+    <div class="alert-box">
+      <span class="eyebrow">Extra Vigilance</span>
+      <h4>High-alert medication categories</h4>
+      <p style="margin:0 0 10px; color:var(--ink-soft); font-size:14.5px;">These classes carry a higher risk of serious harm if used in error — they warrant an independent double-check and extra care in storage and labelling.</p>
+      <ul>
+        <li>Anticoagulants (e.g. heparin, warfarin, DOACs)</li>
+        <li>Insulins and other hypoglycaemic agents</li>
+        <li>Opioids and sedatives</li>
+        <li>Concentrated electrolytes (e.g. potassium chloride, hypertonic saline)</li>
+        <li>Chemotherapy and other antineoplastic agents</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================================
+     SCHEDULE / ACTIVITIES — EDIT: dates, status, presenter, descriptions
+======================================================= -->
+<section class="section" id="schedule">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Campaign Activities</span>
+      <h2>This year's agenda</h2>
+      <p>The ADR Reporting Campaign is live now. The remaining activities below are pending final confirmation — dates will be locked in closer to Medication Safety Week.</p>
+    </div>
+
+    <div class="activity-list">
+
+      <div class="activity-card">
+        <div class="top-row">
+          <h3>Medication Safety Hero Award — ADR Reporting Campaign</h3>
+          <span class="status-pill ongoing"><span class="dot"></span>Ongoing</span>
+        </div>
+        <div class="meta">Awarded to the healthcare professional with the most, and highest quality, ADR reports</div>
+        <div class="dates">
+          <div class="date-chip"><strong>Campaign Period</strong>1 Jul – 31 Oct 2026</div>
+          <div class="date-chip"><strong>Winner Announced</strong>5 Nov 2026</div>
+        </div>
+        <p class="desc">See full eligibility, reporting steps, and the quick guide in the <a href="#adr-campaign" class="desc-link">ADR Campaign section above</a>.</p>
+      </div>
+
+      <div class="activity-card">
+        <div class="top-row">
+          <h3>ADR Reporting CME</h3>
+          <span class="status-pill pending"><span class="dot"></span>Pending Confirmation</span>
+        </div>
+        <div class="meta">Facilitator: Rachel Wang Li Ting</div>
+        <div class="dates">
+          <div class="date-chip"><strong>Proposed Date</strong>3 or 5 Nov 2026</div>
+        </div>
+        <p class="desc"><!-- EDIT --> Continuing Medical Education session on ADR reporting practice and the hospital's reporting workflow. 5 Nov is favoured if doctor attendance can be secured; final date to be confirmed.</p>
+      </div>
+
+      <div class="activity-card">
+        <div class="top-row">
+          <h3>Colouring Contest</h3>
+          <span class="status-pill pending"><span class="dot"></span>Pending Confirmation</span>
+        </div>
+        <div class="meta"><!-- EDIT: audience --> Open to staff and families</div>
+        <div class="dates">
+          <div class="date-chip"><strong>Opens</strong>2 Nov 2026</div>
+          <div class="date-chip"><strong>Submission Deadline</strong>4 Nov 2026</div>
+          <div class="date-chip"><strong>Winner Announced</strong>5 Nov 2026</div>
+        </div>
+        <p class="desc"><!-- EDIT --> Details on theme, categories, and how to submit entries to follow.</p>
+      </div>
+
+      <div class="activity-card">
+        <div class="top-row">
+          <h3>Spelling Bee</h3>
+          <span class="status-pill pending"><span class="dot"></span>Pending Confirmation</span>
+        </div>
+        <div class="meta"><!-- EDIT: audience --></div>
+        <div class="dates">
+          <div class="date-chip"><strong>Date</strong>5 Nov 2026</div>
+        </div>
+        <p class="desc"><!-- EDIT --> Details on format, medication-term word list, and registration to follow.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =======================================================
+     RESOURCES BY ROLE — EDIT: tips per role
+======================================================= -->
+<section class="section" id="resources" style="background:var(--white); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Tailored for Your Role</span>
+      <h2>Resources by role</h2>
+      <p>Select a role to see quick, practical medication safety reminders.</p>
+    </div>
+
+    <div class="tabs" id="tabButtons">
+      <button class="tab-btn active" data-tab="doctors">Doctors</button>
+      <button class="tab-btn" data-tab="pharmacists">Pharmacists</button>
+      <button class="tab-btn" data-tab="nurses">Nurses</button>
+      <button class="tab-btn" data-tab="assistant-pharmacists">Assistant Pharmacists</button>
+      <button class="tab-btn" data-tab="medical-assistants">Medical Assistants</button>
+    </div>
+
+    <div class="tab-panel active" id="doctors">
+      <div class="resource-grid">
+        <div class="resource-card"><span class="dot"></span><p>Write or enter orders clearly — avoid unapproved abbreviations, trailing zeros, and ambiguous units.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Document allergies and adverse drug reactions in every relevant record, every time.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Review for high-risk drug interactions and duplicate therapy before finalising an order.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Communicate medication changes clearly at handover and during transitions of care.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="pharmacists">
+      <div class="resource-grid">
+        <div class="resource-card"><span class="dot"></span><p>Perform an independent double-check on all high-alert medication orders before dispensing.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Complete medication reconciliation thoroughly at admission, transfer, and discharge.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Counsel patients in plain language, confirming understanding of dose, timing, and purpose.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Flag and escalate near misses through the incident reporting system — every report improves the system.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="nurses">
+      <div class="resource-grid">
+        <div class="resource-card"><span class="dot"></span><p>Follow the Rights checklist before every administration — patient, drug, dose, route, time, documentation.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Perform an independent double-check with a colleague for high-alert medications.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Confirm patient identity using two identifiers — never rely on bed number or memory alone.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Speak up immediately if an order looks unclear, unusual, or unsafe.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="assistant-pharmacists">
+      <div class="resource-grid">
+        <div class="resource-card"><span class="dot"></span><p>Check drug name, strength, and formulation carefully against the order before labelling.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Store high-alert and LASA medications separately and clearly labelled.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Support the pharmacist's verification step rather than bypassing it under time pressure.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Report packaging or labelling issues that could contribute to a mix-up.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="medical-assistants">
+      <div class="resource-grid">
+        <div class="resource-card"><span class="dot"></span><p>Support correct storage conditions and stock rotation for ward medication supplies.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Assist with accurate stock checks, especially for controlled and high-alert medications.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Escalate any concern about a medication's condition, labelling, or storage promptly.</p></div>
+        <div class="resource-card"><span class="dot"></span><p>Follow standard procedures consistently, even when the ward is busy.</p></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =======================================================
+     GET INVOLVED — EDIT: toolkit links, hashtag, contact details
+======================================================= -->
+<section class="section" id="involved">
+  <div class="container">
+    <div class="involve">
+      <div class="involve-grid">
+        <div>
+          <span class="eyebrow" style="color:var(--sky);">Get Involved</span>
+          <h2>Take part in Medication Safety Week</h2>
+          <p>Visit the campaign booths, take the pledge, join a session, and share what you learn with your team. Small habits, practised consistently, are what keep patients safe.</p>
+          <div class="hero-actions" style="margin-top:20px;">
+            <a href="#schedule" class="btn btn-primary">See daily activities</a>
+          </div>
+        </div>
+        <div class="toolkit-list">
+          <a href="ADR_Reporting_Guide.pdf" target="_blank" class="toolkit-item"><span>ADR Reporting Quick Guide</span><span class="tag">PDF</span></a>
+          <!-- EDIT: replace # with real links to your files -->
+          <a href="#" class="toolkit-item"><span>Campaign Poster (A3, print-ready)</span><span class="tag">PDF</span></a>
+          <a href="#" class="toolkit-item"><span>High-Alert Medication Checklist</span><span class="tag">PDF</span></a>
+          <a href="#" class="toolkit-item"><span>Ward Quiz &amp; Answer Key</span><span class="tag">DOC</span></a>
+          <a href="#" class="toolkit-item"><span>Pledge Card Template</span><span class="tag">PDF</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-grid" id="contact" style="margin-top:24px;">
+      <div class="contact-card">
+        <span class="eyebrow">Committee</span>
+        <h4>Medication Safety Committee</h4>
+        <p>Pharmacy Department, Hospital Sibu</p>
+        <p><!-- EDIT --> Email: medsafety@hospitalsibu.example</p>
+        <p><!-- EDIT --> Ext: 0000</p>
+      </div>
+      <div class="contact-card">
+        <span class="eyebrow">Pharmacy Department</span>
+        <h4>General Enquiries</h4>
+        <p><!-- EDIT --> Location: Level [X], Pharmacy Wing</p>
+        <p><!-- EDIT --> Operating hours: 8:00 AM – 5:00 PM</p>
+        <p><!-- EDIT --> Ext: 0000</p>
+      </div>
+      <div class="contact-card">
+        <span class="eyebrow">Report an Incident</span>
+        <h4>Medication Incident Reporting</h4>
+        <p><!-- EDIT --> Use the hospital's official incident reporting system.</p>
+        <p><!-- EDIT --> For urgent patient safety concerns, notify the ward-in-charge immediately.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================================
+     FOOTER
+======================================================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark" style="width:28px;height:28px;font-size:11px;">MS</span>
+        Medication Safety Hub
+      </div>
+      <nav>
+        <a href="#adr-campaign">ADR Campaign</a>
+        <a href="#themes">Key Themes</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#resources">Resources</a>
+        <a href="#involved">Get Involved</a>
+      </nav>
+    </div>
+    <p class="fine">© 2026 Hospital Sibu · Pharmacy Department · Medication Safety Committee. For internal educational use during Medication Safety Week 2026.</p>
+    <p class="fine" style="margin-top:6px; opacity:.6;">Website developed by Rachel Wang.</p>
+  </div>
+</footer>
+
+<script>
+  // Reusable countdown — drives both the hero timer and the ADR deadline timer
+  function startCountdown(targetDateStr, ids){
+    const target = new Date(targetDateStr);
+    function tick(){
+      const diff = target - new Date();
+      const dEl = document.getElementById(ids.d);
+      const hEl = document.getElementById(ids.h);
+      const mEl = document.getElementById(ids.m);
+      const sEl = document.getElementById(ids.s);
+      if(!dEl) return;
+      const t = Math.max(diff, 0);
+      const d = Math.floor(t / (1000*60*60*24));
+      const h = Math.floor((t % (1000*60*60*24)) / (1000*60*60));
+      const m = Math.floor((t % (1000*60*60)) / (1000*60));
+      const s = Math.floor((t % (1000*60)) / 1000);
+      dEl.textContent = d;
+      hEl.textContent = String(h).padStart(2,'0');
+      mEl.textContent = String(m).padStart(2,'0');
+      sEl.textContent = String(s).padStart(2,'0');
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  // EDIT: change these dates if the campaign dates change
+  startCountdown('2026-11-02T00:00:00', { d:'hcDays', h:'hcHours', m:'hcMins', s:'hcSecs' });
+  startCountdown('2026-10-31T23:59:59', { d:'cdDays', h:'cdHours', m:'cdMins', s:'cdSecs' });
+
+  // Role tabs
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const tabPanels = document.querySelectorAll('.tab-panel');
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => b.classList.remove('active'));
+      tabPanels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
